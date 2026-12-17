@@ -51,18 +51,29 @@ Settings last across sessions.
 
 ## Themes
 
-Each theme has its own mascot, colors, status line and headlines.
+Each theme has its own mascot, colors, status line and four rotating headlines. Switch with `/stretch theme <name>`.
 
-| Theme | Status line | Sample headline |
-| --- | --- | --- |
-| `sprout` (default) | 🌱 Grow break | Turn over a new leaf with a stretch: |
-| `sunflower` | 🌻 Bloom break | Lean into the light while I work: |
-| `cat` | 🐈 Cat stretch | Paws what you're doing and stretch: |
-| `mug` | ☕ Brew break | Espresso yourself with a stretch: |
+**`sprout`** (default)
+
+![The sprout theme: a smiling potted sprout beside a Box Breathing card, with the status line "Grow break in 12m"](docs/themes/sprout.svg)
+
+**`sunflower`**
+
+![The sunflower theme: a smiling sunflower beside a Box Breathing card, with the status line "Bloom break in 12m"](docs/themes/sunflower.svg)
+
+**`cat`**
+
+![The cat theme: an orange cat face beside a Box Breathing card, with the status line "Cat stretch in 12m"](docs/themes/cat.svg)
+
+**`mug`**
+
+![The mug theme: a smiling coffee mug beside a Box Breathing card, with the status line "Brew break in 12m"](docs/themes/mug.svg)
+
+The images are drawn from the same pixel data the mod uses. In your terminal, the mascot is made of colored half-block characters.
 
 ### Make your own
 
-Themes live in `hooks/themes.ts`. A mascot is a 16 by 16 grid of letters, one letter per pixel, with `.` for see-through. `palette` maps each letter to a color. The mod draws two pixels per character with half blocks, so the mascot takes 16 columns by 8 rows. Add an entry to `THEMES` with an emoji, a label, colors, art and four headlines, and it shows up in `/stretch theme`. A company mascot works well here.
+Themes live in `hooks/themes.ts`. A mascot is a 16 by 16 grid of letters, one letter per pixel, with `.` for see-through. `palette` maps each letter to a color. The mod draws two pixels per character with half blocks, so the mascot takes 16 columns by 8 rows. Add an entry to `THEMES` with an emoji, a label, colors, art and four headlines, and it shows up in `/stretch theme`. A company mascot works well here. To draw README images like the ones above, run `python3 scripts/render-themes.py hooks/themes.ts docs/themes`.
 
 ## Exercises
 

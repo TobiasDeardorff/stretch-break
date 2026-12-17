@@ -108,8 +108,8 @@ export const THEMES: Record<string, Theme> = {
     emoji: '☕',
     label: 'Brew break',
     accent: '#4fb3bf',
-    border: '#2b3a4a',
-    palette: { O: '#1d2b36', M: '#4fb3bf', K: '#6b3e1e', E: '#1d2b36', S: '#b0b8c0' },
+    border: '#4a6a80',
+    palette: { O: '#4a6a80', M: '#4fb3bf', K: '#6b3e1e', E: '#1d2b36', S: '#b0b8c0' },
     art: [
       '...S......S.....',
       '....S....S......',
