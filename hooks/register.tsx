@@ -14,7 +14,7 @@ const LONG_TURN_TOOLS = 3
 const EXERCISES: Omit<Exercise, 'headline' | 'theme'>[] = [
   { name: 'Neck Rolls', steps: 'Roll your head slowly in a full circle, 3 times each way.', why: 'Releases screen tension', seated: true },
   { name: 'Wrist Reset', steps: 'Shake out both hands for 10 sec, then make a fist and spread your fingers 5 times.', why: 'Counters typing strain', seated: true },
-  { name: 'Eye Rest (20-20-20)', steps: 'Look 20 feet away for 20 seconds, then blink slowly 10 times.', why: 'Reduces eye fatigue', seated: true },
+  { name: 'Eye Rest', steps: 'Look at something about 20 feet (6 m) away for 20 seconds.', why: 'Relaxes the eye muscles that lock up on a close screen', seated: true },
   { name: 'Shoulder Shrugs', steps: 'Lift your shoulders to your ears, hold 3 sec, release. 8 times.', why: 'Drains built-up tension', seated: true },
   { name: 'Shoulder Rolls', steps: 'Roll both shoulders forward 8 times, then back 8 times.', why: 'Opens your chest and fixes posture', seated: true },
   { name: 'Chest Opener', steps: 'Clasp your hands behind your back, squeeze your shoulder blades, hold 30 sec.', why: 'Counters the typing hunch', seated: true },

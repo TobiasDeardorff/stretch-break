@@ -1,6 +1,6 @@
 {
   "name": "stretch-break",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A little mascot nudges you to stretch while Claude works on long tasks. Costs no tokens.",
   "author": { "name": "Tobias Deardorff" },
   "license": "MIT",
