@@ -1,0 +1,138 @@
+export type Theme = {
+  emoji: string
+  label: string
+  accent: string
+  border: string
+  palette: Record<string, string>
+  art: string[]
+  headlines: string[]
+}
+
+export const DEFAULT_THEME = 'sprout'
+
+export const THEMES: Record<string, Theme> = {
+  sprout: {
+    emoji: '🌱',
+    label: 'Grow break',
+    accent: '#7ccf6a',
+    border: '#6b3a1f',
+    palette: { L: '#7ccf6a', G: '#3f8f3a', O: '#6b3a1f', P: '#d9774a', E: '#3a1a0a' },
+    art: [
+      '................',
+      '..LL........LL..',
+      '.LLLL......LLLL.',
+      '.LLLLL.GG.LLLLL.',
+      '..LLLLLGGLLLLL..',
+      '....LLLGGLLL....',
+      '.......GG.......',
+      '.......GG.......',
+      '.OOOOOOOOOOOOOO.',
+      '.OPPPPPPPPPPPPO.',
+      '..OPPPPPPPPPPO..',
+      '..OPPEPPPPEPPO..',
+      '..OPPPPPPPPPPO..',
+      '...OPPEPPEPPO...',
+      '...OPPPEEPPPO...',
+      '....OOOOOOOO....',
+    ],
+    headlines: [
+      'Time to branch out while I work:',
+      'Turn over a new leaf with a stretch:',
+      'Sprout a little stretch while I work:',
+      'Stretch your stems while I work:',
+    ],
+  },
+  sunflower: {
+    emoji: '🌻',
+    label: 'Bloom break',
+    accent: '#ffcc22',
+    border: '#7a4a1a',
+    palette: { Y: '#ffcc22', B: '#7a4a1a', D: '#2a1a0a', G: '#3f8f3a', L: '#5cb85c' },
+    art: [
+      '....Y..YY..Y....',
+      '..Y.YYYYYYYY.Y..',
+      '..YYYYYYYYYYYY..',
+      '.YYYYBBBBBBYYYY.',
+      '..YYBBBBBBBBYY..',
+      'YYYYBDBBBBDBYYYY',
+      '.YYYBBBBBBBBYYY.',
+      'YYYYBBDBBDBBYYYY',
+      '.YYYBBBDDBBBYYY.',
+      '..YYYBBBBBBYYY..',
+      '.YYYYYYYYYYYYYY.',
+      '..Y.YYYYYYYY.Y..',
+      '....Y..GG..Y....',
+      '...LL..GG..LL...',
+      '....LLLGGLLL....',
+      '.......GG.......',
+    ],
+    headlines: [
+      'Lean into the light while I work:',
+      'Photosynthesize a stretch while I work:',
+      'Grow for it! Stretch while I work:',
+      'Turn toward the sun while I work:',
+    ],
+  },
+  cat: {
+    emoji: '🐈',
+    label: 'Cat stretch',
+    accent: '#f29a3c',
+    border: '#3a2a20',
+    palette: { O: '#3a2a20', C: '#f29a3c', P: '#f4a6b4', E: '#2a1a0a', W: '#fff3e0' },
+    art: [
+      '................',
+      '..OO........OO..',
+      '..OCO......OCO..',
+      '..OPCO....OCPO..',
+      '.OPPCOOOOOOCPPO.',
+      '.OCCCCCCCCCCCCO.',
+      'OCCCCCCCCCCCCCCO',
+      'OCCEECCCCCCEECCO',
+      'OCCEECCCCCCEECCO',
+      'OCCCCCCCCCCCCCCO',
+      'OCCCCCWPPWCCCCCO',
+      'OCCCWWWOOWWWCCCO',
+      '.OCCWOWWWWOWCCO.',
+      '..OCCWWWWWWCCO..',
+      '...OOCCCCCCOO...',
+      '.....OOOOOO.....',
+    ],
+    headlines: [
+      'Paws what you\'re doing and stretch:',
+      'Feline stiff? Stretch while I work:',
+      'Time for a purr-fect stretch:',
+      'You\'ve got to be kitten me. Stretch break:',
+    ],
+  },
+  mug: {
+    emoji: '☕',
+    label: 'Brew break',
+    accent: '#4fb3bf',
+    border: '#4a6a80',
+    palette: { O: '#4a6a80', M: '#4fb3bf', K: '#6b3e1e', E: '#1d2b36', S: '#b0b8c0' },
+    art: [
+      '...S......S.....',
+      '....S....S......',
+      '...S......S.....',
+      '................',
+      'OOOOOOOOOOOOOO..',
+      'OKKKKKKKKKKKKO..',
+      'OMMMMMMMMMMMMOOO',
+      'OMMMMMMMMMMMMO.O',
+      'OMMEMMMMMMEMMO.O',
+      'OMMEMMMMMMEMMO.O',
+      'OMMMMMMMMMMMMO.O',
+      'OMMMEMMMMEMMMOOO',
+      'OMMMMEEEEMMMMO..',
+      'OMMMMMMMMMMMMO..',
+      '.OMMMMMMMMMMO...',
+      '..OOOOOOOOOO....',
+    ],
+    headlines: [
+      'Espresso yourself with a stretch:',
+      'Stretch a latte while I work:',
+      'Don\'t be bitter, stretch while I work:',
+      'Brew-tiful time for a stretch:',
+    ],
+  },
+}

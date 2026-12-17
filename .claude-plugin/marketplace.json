@@ -1,0 +1,5 @@
+{
+  "name": "stretch-break",
+  "owner": { "name": "Tobias Deardorff" },
+  "plugins": [{ "name": "stretch-break", "source": "./" }]
+}
